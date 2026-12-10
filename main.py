@@ -4,7 +4,7 @@ import sys
 TEXT = (
     "Make each daily check-in paint one tile of a shared mural, and when your "
     "30 tiles are filled your section mints as a badge, so a skipped day leaves "
-    "a visible hole beside your name that the whole server can see."
+    "a visible hole beside your name until a friend's check-in patches it."
 )
 
 
